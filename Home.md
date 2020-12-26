@@ -1,4 +1,6 @@
 Welcome to the smooth-app wiki!
+# Mindmap
+https://docs.google.com/drawings/d/16NeuCuXpOGFOm-qwcAdu0D9DqkZUirj5YjeSIeCGuqk/edit
 
 # Technical overview
 
