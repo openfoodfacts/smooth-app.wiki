@@ -8,6 +8,9 @@ https://docs.google.com/document/d/1dOryz657AaAC7feaVMWvzdxB8RQ1Ze8O7PEk1QiJUww/
 
 # Roadmap
 
+# Release checklist
+https://docs.google.com/spreadsheets/d/1QALvoxIdFgRCcev87w6WPtUHwztGrX2MCZfKuAARX0s/edit#gid=0
+
 # Interesting Packages
 * https://pub.dev/packages/nutrition (Apple/Google Health bridge)
 * https://pub.dev/packages/openfoodfacts (our own package)
