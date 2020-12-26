@@ -4,6 +4,8 @@ https://docs.google.com/drawings/d/16NeuCuXpOGFOm-qwcAdu0D9DqkZUirj5YjeSIeCGuqk/
 
 # Technical overview
 
+https://docs.google.com/document/d/1dOryz657AaAC7feaVMWvzdxB8RQ1Ze8O7PEk1QiJUww/edit#heading=h.u53wgh648h3k
+
 # Roadmap
 
 # Interesting Packages
