@@ -20,13 +20,13 @@ Smoothie Design
 |------------------|-------------|------------|
 | primary          | White       | 0xFF181818 |
 | primaryVariant   | /           | /          |
-| secondary        | /           | /          |
+| secondary        | 696464/Grey | Black      |
 | secondaryVariant | /           | /          |
 | surface          | White       | 0xFF181818 |
 | background       | White       | Black      |
-| error            | FFf00a2c    | FFf00a2c   |
+| error            | f00a2c      | FFf00a2c   |
 | onPrimary        | Black       | White      |
-| onSecondary      | Black       | White      |
+| onSecondary      | White       | White      |
 | onSurface        | Black       | White      |
 | onBackground     | Black       | White      |
 | onError          | White       | White      |
