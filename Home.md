@@ -30,3 +30,16 @@ https://docs.google.com/spreadsheets/d/1QALvoxIdFgRCcev87w6WPtUHwztGrX2MCZfKuAAR
 * https://pub.dev/packages/esc_pos_utils (for potential cool projects: Basic Flutter/Dart classes for ESC/POS printing. Ticket class generates ESC/POS commands that can be sent to a thermal printer.)
 
 * https://pub.dev/packages/pass_flutter (A Flutter library for getting and reading Apple Wallet passes. Might be useful for 3rd party apps)
+
+# 3 letter Locales that need to be deleted
+Delete app_crs.arb
+Delete app_fil.arb
+Delete app_lol.arb
+Delete app_sat.arb
+Delete app_sco.arb
+Delete app_sma.arb
+Delete app_son.arb
+Delete app_tzl.arb
+Delete app_val.arb
+Delete app_vec.arb
+Delete app_vls.arb
