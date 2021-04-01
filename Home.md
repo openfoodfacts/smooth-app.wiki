@@ -33,7 +33,6 @@ https://docs.google.com/spreadsheets/d/1QALvoxIdFgRCcev87w6WPtUHwztGrX2MCZfKuAAR
 
 # 3 letter Locales that need to be deleted
 Delete app_crs.arb
-Delete app_fil.arb
 Delete app_lol.arb
 Delete app_sat.arb
 Delete app_sco.arb
