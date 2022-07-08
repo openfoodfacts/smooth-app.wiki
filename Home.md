@@ -16,4 +16,10 @@ Welcome to the smooth-app wiki!
 * https://pub.dev/packages/firebase_ml_vision/changelog (it seems that they added x-platform barcode scan without a firebase dep since we last checked) 
 * https://pub.dev/packages/esc_pos_utils (for potential cool projects: Basic Flutter/Dart classes for ESC/POS printing. Ticket class generates ESC/POS commands that can be sent to a thermal printer.)
 * https://pub.dev/packages/pass_flutter (A Flutter library for getting and reading Apple Wallet passes. Might be useful for 3rd party apps)
-
+### Sentry refresh
+For the record, in the `ios` folder I've run:
+```shell
+pod update
+pod install
+pod update Sentry
+```
