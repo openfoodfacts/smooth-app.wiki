@@ -1,8 +1,8 @@
-Smooth-App is the official mobile application for [Open Food Facts](https://github.com/openfoodfacts), which relies on the Flutter's framework.
+Smooth-App is the official mobile application for [Open Food Facts](https://github.com/openfoodfacts), which relies on Flutter's framework.
 
 # Requirements
 
-To build the application, we currently depends on the [latest stable version of Flutter](https://docs.flutter.dev/development/tools/sdk/releases) (3.7.x as of writing this article). You can download and install the framework, by following the [instructions on the official website](https://docs.flutter.dev/get-started/install).
+To build the application, we currently depend on the [latest stable version of Flutter](https://docs.flutter.dev/development/tools/sdk/releases) (3.7.x as of writing this article). You can download and install the framework, by following the [instructions on the official website](https://docs.flutter.dev/get-started/install).
 
 The application only - and officially - supports Android and iOS (whereas Flutter supports both web and desktop).
 
@@ -28,7 +28,7 @@ Each store has its own configuration to use a different barcode scanning engine 
 
 ### With IntelliJ IDEA
 
-At the top of the screen, you have multiple Run configurations available, which links to the correct store/platform you want to test:
+At the top of the screen, you have multiple _Run configurations_ available, which link to the correct store/platform you want to test:
 
 ![](https://image.noelshack.com/fichiers/2023/13/4/1680159969-screenshot-2023-03-30-at-09-04-54.png)
 
@@ -58,7 +58,7 @@ Error running pod install
 Error launching application on iPhone 14 Pro.
 ```
 
-In that case, you simply to need to:
+In that case, you simply need to:
 1. Move to the `ios` folder (within _packages/smooth_app/_)
 2. Run the `pod update` command
 3. Go back to the main folder and re-run `flutter run`
