@@ -1,4 +1,5 @@
 Welcome to the smooth-app wiki!
+* [How to build and run the application](https://github.com/openfoodfacts/smooth-app/wiki/Build-and-run-the-app)
 * [Mindmap](https://docs.google.com/drawings/d/16NeuCuXpOGFOm-qwcAdu0D9DqkZUirj5YjeSIeCGuqk/edit)
 * [Technical overview](https://docs.google.com/document/d/1dOryz657AaAC7feaVMWvzdxB8RQ1Ze8O7PEk1QiJUww/edit#heading=h.u53wgh648h3k)
 * [Roadmap(also includes a package to assess tab)](https://docs.google.com/spreadsheets/d/1wOPRO3XYv_a5uO7FypiZ95SOE4LbmGhh_qO73SsxdzU/edit#gid=0)
